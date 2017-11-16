@@ -42,7 +42,15 @@ Ranges to be tested:
 
 Should there be unresolved galaxies in the database for this case?
 
-# Available Software
+# Evaluation
+
+What will constitute a good/ accurate fit? Should errors be taken into account or ignored as none have proper errors. Should the fits be radially evaluated? Is only the rotation curve important or is the inclination and PA as well. Is run time an issue?
+
+# Database
+
+What type of galaxies should the database contain and how many? A bit of this is set up in the test cases but on this page we will make a numerical assessment.
+
+# Software to be Tested
 
 - FAT
 - 3D-Barolo
@@ -51,6 +59,6 @@ Should there be unresolved galaxies in the database for this case?
 - DiskFit (Automated?)
 - VelFit (Automated?)
 - Rotcur (Automated?)
-- Galactus 
+- Galactus ? 
 
 
