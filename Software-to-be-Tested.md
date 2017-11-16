@@ -1,0 +1,8 @@
+- FAT
+- 3D-Barolo
+- 2DBAT
+- GBKFIT
+- DiskFit (Automated?)
+- VelFit (Automated?)
+- Rotcur (Automated?)
+- Galactus ? 
