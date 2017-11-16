@@ -1,7 +1,9 @@
-[[Database|Database]]
+[[Mainpage|Home]]
 
-[[Test Cases|Test-cases]]
+- [[Database|Database]]
 
-[[Evaluation|Evaluation]]
+- [[Test Cases|Test-cases]]
 
-[[Software to Test|Software-to-be-Tested]]
+- [[Evaluation|Evaluation]]
+
+- [[Software to Test|Software-to-be-Tested]]
